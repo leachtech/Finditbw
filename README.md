@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FinditBW - Find Anything in Botswana 🇧🇼
 
 A modern, responsive, PWA-ready classified ads platform for Botswana. Built with React, TypeScript, Tailwind CSS, and Framer Motion. Fully optimized for Lovable.dev integration.
@@ -279,3 +280,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Made with ❤️ for Botswana** 🇧🇼
+=======
+# Finditbw
+>>>>>>> 8685b2a44ce6829869ad93c538b7f8c9c4aca60f
