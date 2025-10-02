@@ -1,4 +1,5 @@
 // Type definitions for FinditBW
+import React from 'react';
 
 export interface Ad {
   id: string;
@@ -23,7 +24,7 @@ export interface Ad {
 
 export interface Category {
   name: string;
-  icon: any; // Lucide React icon component
+  icon: React.ComponentType<{ className?: string }>; // Lucide React icon component
   color: string;
   id: string;
   href: string;
@@ -60,13 +61,6 @@ export interface TrendingAd {
   clicks: number;
 }
 
-// Lovable integration types
-export interface LovableAction {
-  action: string;
-  data: Record<string, any>;
-  timestamp: number;
-}
-
 // API response types
 export interface ApiResponse<T> {
   success: boolean;
@@ -81,4 +75,11 @@ export interface PaginatedResponse<T> {
   page: number;
   limit: number;
   hasMore: boolean;
+}
+
+// Lovable integration types
+export interface LovableAction {
+  action: string;
+  data: Record<string, unknown>;
+  timestamp: number;
 }

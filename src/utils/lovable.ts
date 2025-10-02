@@ -2,13 +2,13 @@
 
 export interface LovableAction {
   action: string;
-  data: Record<string, any>;
+  data: Record<string, unknown>;
   timestamp: number;
 }
 
 // Placeholder for Lovable actions - replace with actual Lovable integration
 export const lovable = {
-  action: (action: string, data: Record<string, any> = {}) => {
+  action: (action: string, data: Record<string, unknown> = {}) => {
     console.log(`[LOVABLE ACTION] ${action}:`, data);
     
     // TODO: Replace with actual Lovable integration
@@ -47,7 +47,7 @@ export const LOVABLE_ACTIONS = {
 } as const;
 
 // Helper function to create standardized Lovable actions
-export const createLovableAction = (action: string, data: Record<string, any> = {}) => {
+export const createLovableAction = (action: string, data: Record<string, unknown> = {}) => {
   return lovable.action(action, {
     ...data,
     timestamp: Date.now(),
